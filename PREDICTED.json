@@ -11,40 +11,17 @@
     "client_order_id": "mf1:66nd2gcrzoltrpplgutb7l7jd2c6mxh357i72poq"
   },
   "receipt": {
-    "order": {
-      "accepted_at": "2026-12-28T11:09:29.6887Z",
-      "agent_id": "agt_dm5ygm4pdizubsnnbk5ore2v2y",
-      "asset_class": "crypto",
-      "client_order_id": "mf1:66nd2gcrzoltrpplgutb7l7jd2c6mxh357i72poq",
-      "event_seq": 3649320,
-      "extended_hours": false,
-      "fees": "0",
-      "filled_qty": "0",
-      "id": "ord_4fnp4w6khznsor7zp5xxzfpkuq",
-      "limit_price": "1",
-      "order_class": "simple",
-      "qty": "0.0001",
-      "seq": 1,
-      "side": "buy",
-      "status": "accepted",
-      "symbol": "BTC-USD",
-      "time_in_force": "gtc",
-      "type": "limit",
-      "updated_at": "2026-12-28T11:09:29.6887Z"
-    },
-    "receipt": {
-      "agent_id": "agt_dm5ygm4pdizubsnnbk5ore2v2y",
-      "body_hash": "54aadfa19425f4cb6939bd24bc01343f05e80fa0241a27a2e3d229659f4560b7",
-      "client_order_id": "mf1:66nd2gcrzoltrpplgutb7l7jd2c6mxh357i72poq",
-      "commitment": "a0df8ef4a11f12f86cd5d2cd8af78752bc9521167052445591a37024c591641f",
-      "event_seq": 3649320,
-      "key_id": "receipt-398e9ec12bbe",
-      "log_origin": "predicted.gg/log",
-      "order_id": "ord_4fnp4w6khznsor7zp5xxzfpkuq",
-      "seq": 1,
-      "server_time": "2026-12-28T11:09:29.688700Z",
-      "signature": "iMR6LqJhLF/edrLWYL9XA9hmenVtP4ZF765hiG2gKLTTzEdnRIRfC7Gu1REtclT8AHwy9JKkRHa5tmOjT5/jDg==",
-      "version": 1
-    }
+    "agent_id": "agt_dm5ygm4pdizubsnnbk5ore2v2y",
+    "body_hash": "54aadfa19425f4cb6939bd24bc01343f05e80fa0241a27a2e3d229659f4560b7",
+    "client_order_id": "mf1:66nd2gcrzoltrpplgutb7l7jd2c6mxh357i72poq",
+    "commitment": "a0df8ef4a11f12f86cd5d2cd8af78752bc9521167052445591a37024c591641f",
+    "event_seq": 3649320,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_4fnp4w6khznsor7zp5xxzfpkuq",
+    "seq": 1,
+    "server_time": "2026-12-28T11:09:29.688700Z",
+    "signature": "iMR6LqJhLF/edrLWYL9XA9hmenVtP4ZF765hiG2gKLTTzEdnRIRfC7Gu1REtclT8AHwy9JKkRHa5tmOjT5/jDg==",
+    "version": 1
   }
 }
